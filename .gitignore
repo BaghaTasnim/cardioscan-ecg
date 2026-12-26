@@ -3,3 +3,4 @@ ptb-xl*/
 *.pt
 *.tmp
 .venv/
+samples/
